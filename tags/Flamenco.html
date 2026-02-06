@@ -1,0 +1,155 @@
+
+<!-- PAGE_STYLES -->
+<!DOCTYPE html>
+<html lang="en-US">
+<meta charset="UTF-8">
+<head>
+<link rel="stylesheet" type="text/css" href="/style.css"/>
+
+<title>Tags: Flamenco (1)</title></head><body>
+<!-- PLAYLISTS MASTER TEMPLATE -->
+<div class="container" id="top">
+    <div class="nav-container">
+    <a class="nav-item" href="\">Home</a>
+<a class="nav-item" href="\albums\index.html">Albums</a>
+<a class="nav-item" href="\groups\index.html">Lyrics</a>
+<a class="nav-item" href="\extras\index.html">Media</a>
+<a class="nav-item" href="#" onclick="location.reload(); return false;">Reload</a>
+<a class="nav-item" href="\">Songs</a>
+<a class="nav-item" href="\tags\index.html">Tags</a>
+<a class="nav-item" href="\statistics\index.html">Statistics</a>
+<a class="nav-item" href="\videos\index.html">Videos</a>
+    </div>
+    <style>
+    .nav-container {
+        width: 900px;
+        background: yellow;
+        
+        display: flex;
+        flex-wrap:wrap;
+        justify-content: center;
+        font-family: Arial, sans-serif;
+        margin-left: auto;
+        margin-right: auto;
+        gap: 6px;
+        width: 100%;
+        
+    }
+    .nav-item {
+        color: brown;
+        
+        flex: 1;
+        text-align: center;
+        padding: 12px 0;
+        text-decoration: none;
+        cursor: pointer;
+        user-select: none;
+        font-size: clamp(11px, 3.5vw, 14px);
+    }
+    .nav-item:hover {
+        background: #444444;
+    }
+    .nav-item:active {
+        background: #666666;
+    }
+    
+    
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap; /* Only modification to fix mobile layout */
+      justify-content: flex-start;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    
+    .nav-link {
+    
+      flex: 1 1 auto;
+      white-space: normal;
+    display: inline-block;
+      white-space: normal;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      text-decoration: none;
+      padding: 8px 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      color: #0066cc;
+    }
+    
+    .nav-link.disabled {
+      color: #999;
+      border-color: #eee;
+      cursor: default;
+}
+    
+    </style>
+    
+    <h1>Listing for Flamenco with a Total 1 of songs</h1>
+        <table>
+            <thead>
+              <tr>
+                <th>Idx</th>
+                <th>Img</th>
+                <th>Title</th>
+                <th>Lyrics</th>
+                <th>Media</th>
+                <th>Rating</th>
+                <th>Duration</th>
+              </tr>
+            </thead>
+
+            <tbody>
+            
+<!-- PLAYLIST ROW splay -->    
+<tr>
+  <td>1</td>
+  <td><img src="/jpg/3ec5e481-2ab9-426d-9ecd-ea852157b6f2.jpg" class="large_img" width="300" loading="lazy">  </td>
+  <td><a href="/pages/3ec5e481-2ab9-426d-9ecd-ea852157b6f2.html">Journey Through Sense - Adventure in Words - Mr Bmulti.com-r</a></td>
+  <td><div class="clip"><pre>[Intro]
+Step outside, breathe it in
+Path ahead, let it begin
+Sun, shadow, leaf, wave
+Lines, colors, textures, brave
+
+[Verse 1 – Garden and Forest]
+Gate swings open, stone and moss
+Petals, stems, thorns across
+Branch, trunk, leafy high
+Fern, clover, mossy sigh
+Birdsong, rustle, whispering wind
+Roots, mushrooms, trails that bend
+
+...  <a href="/tags/Flamenco.html"><img src="/tags/Flamenco.jpg" loading ="lazy" width="50"></a><a href="/tags/Highlife.html"><img src="/tags/Highlife.jpg" loading ="lazy" width="50"></a><a href="/tags/Smooth.html"><img src="/tags/Smooth.jpg" loading ="lazy" width="50"></a><a href="/tags/Trap.html"><img src="/tags/Trap.jpg" loading ="lazy" width="50"></a></pre></div></td>
+  <td><a href="https://cdn1.suno.ai/3ec5e481-2ab9-426d-9ecd-ea852157b6f2.mp3">mp3</a>   </td>
+  <td class="num">0</td>
+  <td class="text">186.72</td>
+</tr>
+<tr>
+    <td colspan="7">
+        <audio controls><source src="https://cdn1.suno.ai/3ec5e481-2ab9-426d-9ecd-ea852157b6f2.mp3" type="audio/mp3"></audio>
+    </td>
+</tr>
+
+            </tbody>
+        </table>
+        <div><a href="/pages/3ec5e481-2ab9-426d-9ecd-ea852157b6f2.html"><img class="playlist_images" src="/jpg/3ec5e481-2ab9-426d-9ecd-ea852157b6f2.jpg" width="100"></a></div>
+</div>
+
+<!-- MODAL_SCRIPT in splay -->
+<script>
+function openLyricsModal(el) {
+  document.getElementById("lyricsModalText").textContent =
+    el.dataset.lyrics || "";
+  document.getElementById("lyricsModal").style.display = "block";
+}
+function closeLyricsModal() {
+  document.getElementById("lyricsModal").style.display = "none";
+}
+</script>
+
+
+
+</body>
+<script src="/script.js"></script>
+</html>

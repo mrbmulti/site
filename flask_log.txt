@@ -1,0 +1,7 @@
+=== DIRECTORY ACCESS STATS ===
+Directory Path                           | Hits      
+-------------------------------------------------------
+404 ERROR: /style.css                    | 3         
+404 ERROR: /script.js                    | 2         
+/                                        | 1         
+404 ERROR: /favicon.ico                  | 1         
